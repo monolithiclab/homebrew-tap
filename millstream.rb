@@ -5,21 +5,21 @@
 class Millstream < Formula
   desc "Pipeline platform for work that mixes code, LLM agents and human decisions"
   homepage "https://github.com/monolithiclab/millstream"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.0/millstream_0.1.0_darwin_amd64.tar.gz"
-      sha256 "8d0c4d7769171ac6b1a749cca4c0bcc93b25285d3ead4a351f5b383d49119776"
+      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.1/millstream_0.1.1_darwin_amd64.tar.gz"
+      sha256 "5f7e4576e2d84cf6493f21c780e1f4f55e21c45ce237066ef7da12da8afec435"
 
       define_method(:install) do
         bin.install "millstream"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.0/millstream_0.1.0_darwin_arm64.tar.gz"
-      sha256 "d270a55f248a4f236288ea4ecc7d3eca23b4e4e26b1ce565230e86ed743b6f2a"
+      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.1/millstream_0.1.1_darwin_arm64.tar.gz"
+      sha256 "bd0b018199ac3b4084a3537533f3dd87663b76dfbc689037bde34fde7f357871"
 
       define_method(:install) do
         bin.install "millstream"
@@ -29,15 +29,15 @@ class Millstream < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.0/millstream_0.1.0_linux_amd64.tar.gz"
-      sha256 "fdfed0d267511a987713c61c2169b8824b1dd4026824c465b6e8a3dde2fa0ba7"
+      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.1/millstream_0.1.1_linux_amd64.tar.gz"
+      sha256 "5712df2d101cc0b25b4439ca0bc071d836a17460f24d580b2926003e349dfa4d"
       define_method(:install) do
         bin.install "millstream"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.0/millstream_0.1.0_linux_arm64.tar.gz"
-      sha256 "a54ae2ca4e1063c5acab561d6b042781bde4f59a861a6c77b2f61e4412388a41"
+      url "https://github.com/monolithiclab/millstream/releases/download/v0.1.1/millstream_0.1.1_linux_arm64.tar.gz"
+      sha256 "19aabdcccf9270abe3fd219c1cc4e4184881a443d167974dfb4db90aaa7eb699"
       define_method(:install) do
         bin.install "millstream"
       end
